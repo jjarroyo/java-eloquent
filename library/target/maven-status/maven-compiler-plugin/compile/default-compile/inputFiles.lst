@@ -1,0 +1,15 @@
+C:\Users\JORGE\Desktop\Java\Proyectos\JavaEloquent\library\src\main\java\com\eloquent\annotations\Column.java
+C:\Users\JORGE\Desktop\Java\Proyectos\JavaEloquent\library\src\main\java\com\eloquent\annotations\Hidden.java
+C:\Users\JORGE\Desktop\Java\Proyectos\JavaEloquent\library\src\main\java\com\eloquent\annotations\PrimaryKey.java
+C:\Users\JORGE\Desktop\Java\Proyectos\JavaEloquent\library\src\main\java\com\eloquent\annotations\Table.java
+C:\Users\JORGE\Desktop\Java\Proyectos\JavaEloquent\library\src\main\java\com\eloquent\builder\QueryBuilder.java
+C:\Users\JORGE\Desktop\Java\Proyectos\JavaEloquent\library\src\main\java\com\eloquent\connection\DatabaseConfig.java
+C:\Users\JORGE\Desktop\Java\Proyectos\JavaEloquent\library\src\main\java\com\eloquent\connection\DatabaseDriver.java
+C:\Users\JORGE\Desktop\Java\Proyectos\JavaEloquent\library\src\main\java\com\eloquent\connection\DB.java
+C:\Users\JORGE\Desktop\Java\Proyectos\JavaEloquent\library\src\main\java\com\eloquent\exceptions\EloquentException.java
+C:\Users\JORGE\Desktop\Java\Proyectos\JavaEloquent\library\src\main\java\com\eloquent\model\EloquentModel.java
+C:\Users\JORGE\Desktop\Java\Proyectos\JavaEloquent\library\src\main\java\com\eloquent\model\Model.java
+C:\Users\JORGE\Desktop\Java\Proyectos\JavaEloquent\library\src\main\java\com\eloquent\pagination\Paginator.java
+C:\Users\JORGE\Desktop\Java\Proyectos\JavaEloquent\library\src\main\java\com\eloquent\schema\Schema.java
+C:\Users\JORGE\Desktop\Java\Proyectos\JavaEloquent\library\src\main\java\com\eloquent\traits\HasTimestamps.java
+C:\Users\JORGE\Desktop\Java\Proyectos\JavaEloquent\library\src\main\java\com\eloquent\traits\SoftDeletes.java
